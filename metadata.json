@@ -1,0 +1,7 @@
+{
+  "name": "Goods Tracking and Transportation Management System",
+  "description": "Comprehensive goods tracking and transportation management system for Funtua Garage, Samaru, Zaria with consignment registration, milestones, waybills, fleet management, and public tracking.",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
